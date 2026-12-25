@@ -2,4 +2,6 @@
 
 Static company site for Eltheia Inc. Plain HTML and one stylesheet, no build step. Hosted on GitHub Pages from `main`; `CNAME` holds the domain. Pages serves `/privacy` for `privacy.html`, so links stay clean.
 
-The app-specific privacy policy and terms live in each app; these pages link to them. Eltheia Books (the reader) lives at books.eltheia.com; `privacy.html` and `terms.html` link to its pages there.
+Eltheia Journal, Atmos, Words and Games each have `privacy.html` and `support.html` in their own folder here. Eltheia eReader's pages live at books.eltheia.com; `privacy.html`, `support.html` and `terms.html` link to them. The reader's page stays at `/books` so old links keep working.
+
+The fonts are served from `fonts/`, so no page contacts a font service.
